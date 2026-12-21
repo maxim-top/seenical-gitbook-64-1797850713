@@ -1,0 +1,14 @@
+{
+    "template": "seenical",
+    "repository_version": 1,
+    "patch_level": 2,
+    "kb_template_version": 1,
+    "default_language": "zh-hans",
+    "languages": {
+        "zh-hans": {
+            "source_dir": "zh-hans",
+            "public_path": "/"
+        }
+    },
+    "legacy_root_language": "zh-hans"
+}
