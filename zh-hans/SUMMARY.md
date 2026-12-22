@@ -14,6 +14,5 @@
 * [生态集成](integrations/README.md)
 * [解决方案](solutions/README.md)
   * [最新](solutions/latest/README.md)
-    * [设计团队如何用松塔样品台共享样品清单](solutions/design-team-sample-sharing-211-20261222-1-1-1797933607.md)
 * [术语表](glossary/README.md)
 * [产品动态](news/README.md)
