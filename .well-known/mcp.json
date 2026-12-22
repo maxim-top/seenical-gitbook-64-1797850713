@@ -1,0 +1,6 @@
+{
+  "url": "https://connector.lanyingim.com/grow_ai/mcp/jxkzre",
+  "transport": "streamable-http",
+  "tool": "search_public_knowledge",
+  "instructions": "匿名连接，先用 tools/list 查看当前授权范围，再传 language、query 和可选的 section。引用返回的正式链接和版本。"
+}
