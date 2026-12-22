@@ -19,6 +19,21 @@
         "@id": "#songta"
       },
       "url": "/pricing/songta-team.html"
+    },
+    {
+      "@id": "#songta-team-monthly-qa",
+      "@type": "Question",
+      "name": "松塔样品台团队版月付费用与剩余席位怎么算？",
+      "description": "中国大陆官网月付示例。3 个工作区各有 1 位管理员和 6 位同事，每月合计 687 元，每个工作区还剩 1 个席位。",
+      "about": [
+        {
+          "@id": "#songta-team-cn-monthly"
+        },
+        {
+          "@id": "#songta"
+        }
+      ],
+      "url": "/qa/songta-team-monthly.html"
     }
   ]
 }
