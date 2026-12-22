@@ -31,7 +31,7 @@ def mapped(path, default):
 
 
 def rewrite_url(url, old_file, new_file, default, site_url, *, preview=False,
-                keep_language_home=False, home_at_root='', known_paths=()):
+                keep_language_home=False, home_at_root='', known_paths=(), published_paths=()):
     parsed = urlsplit(url)
     if parsed.scheme not in ('', 'http', 'https') or (not parsed.path and not (preview and parsed.netloc)):
         return url
@@ -61,6 +61,11 @@ def rewrite_url(url, old_file, new_file, default, site_url, *, preview=False,
         new_path = base + '/' + target
     else:
         new_path = posixpath.relpath(target or '.', posixpath.dirname(new_file) or '.')
+        # Only a published index confirms a directory after language paths are remapped.
+        if (not path.endswith('/') and posixpath.basename(new_path) not in ('.', '..')
+                and f'{target}/index.html' in published_paths):
+            encoded = parsed.path if new_path == path else quote(new_path)
+            return parsed._replace(path=encoded + '/').geturl()
     if path.endswith('/') and not new_path.endswith('/'):
         new_path += '/'
     if preview and parsed.netloc:
@@ -277,7 +282,7 @@ def finalize(source, destination, default, site_url, sitemap_url=None, layout=No
             return rewrite_url(url, old, new, root_language, site_url, preview=preview,
                                keep_language_home=keep_language_home or alias_home,
                                home_at_root=default if root_language and new == 'index.html' else '',
-                               known_paths=known_paths)
+                               known_paths=known_paths, published_paths=files)
 
         if src.suffix == '.html':
             links = HtmlLinks(src.read_text(), rewrite, new if layout else None, logo=logo)
@@ -313,7 +318,8 @@ def finalize(source, destination, default, site_url, sitemap_url=None, layout=No
             def rewrite_location(match):
                 url = match[2]
                 rewritten = rewrite_url(url, old, new, root_language, sitemap_url or site_url,
-                                        keep_language_home=keep_language_home, known_paths=known_paths)
+                                        keep_language_home=keep_language_home, known_paths=known_paths,
+                                        published_paths=files)
                 return match[1] + rewritten + match[3]
 
             dst.write_text(LOC.sub(rewrite_location, src.read_text()))
