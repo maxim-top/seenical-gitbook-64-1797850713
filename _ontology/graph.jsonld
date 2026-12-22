@@ -34,6 +34,21 @@
         }
       ],
       "url": "/qa/songta-team-monthly.html"
+    },
+    {
+      "@id": "#songta-team-12-seats",
+      "@type": "Question",
+      "name": "松塔样品台团队版里，1 位管理员和 11 位同事刚好用满席位吗？",
+      "description": "按中国大陆官网月付的模拟报价，团队版每个工作区每月 299 元，含 12 个成员席位。1 位管理员和 11 位同事共用一个工作区，剩余 0 席。",
+      "about": [
+        {
+          "@id": "#songta-team-cn-monthly"
+        },
+        {
+          "@id": "#songta"
+        }
+      ],
+      "url": "/qa/songta-team-12-seats.html"
     }
   ]
 }
