@@ -7,6 +7,8 @@
 * [定价与配额](pricing/README.md)
   * [松塔样品台团队版如何计费？（模拟报价）](pricing/songta-team.md)
 * [选型问答](qa/README.md)
+  * [最新](qa/latest/README.md)
+    * [松塔样品台团队版月付：4 个工作区席位够用吗？每月费用多少？](qa/songta-team-monthly-cost-209-20261222-1-1-1797923396.md)
   * [松塔样品台团队版月付费用与剩余席位怎么算？](qa/songta-team-monthly.md)
 * [生态集成](integrations/README.md)
 * [解决方案](solutions/README.md)
