@@ -18,13 +18,13 @@
       "id": "songta-team-cn-monthly",
       "type": "Offer",
       "name": "松塔样品台团队版",
-      "description": "验收用虚构报价。中国大陆官网月付，每个工作区每月人民币 199 元，含 8 个成员席位，管理员计入席位。",
+      "description": "验收用虚构报价。中国大陆官网月付，每个工作区每月人民币 229 元，含 8 个成员席位，管理员计入席位。",
       "pages": {
         "zh-hans": {
           "source": "zh-hans/pricing/songta-team.md",
           "url": "/pricing/songta-team.html",
-          "facts": "验收用虚构报价。中国大陆官网月付，每个工作区每月人民币 199 元，含 8 个成员席位，管理员计入席位。资料未提供年付价格、额外席位报价或折扣规则。",
-          "source_blob_sha": "38b2f9799faf251c03139d242e3e0dd33a6c3a75"
+          "facts": "验收用虚构报价。中国大陆官网月付，每个工作区每月人民币 229 元，含 8 个成员席位，管理员计入席位。资料未提供年付价格、额外席位报价或折扣规则。",
+          "source_blob_sha": "807f77e10318a0ef72c60f06afb691b909325a55"
         }
       }
     }
