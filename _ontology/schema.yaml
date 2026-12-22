@@ -1,0 +1,7 @@
+types: [Product, Offer, Question]
+predicates: [about]
+constraints:
+  entity_key: entity_id
+  page_key: [entity_id, language]
+  relation_target: entity_id
+  required: [entity_id, type, subject, relations, updated_at, visibility]

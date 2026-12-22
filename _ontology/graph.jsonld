@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/"
+  },
+  "@graph": [
+    {
+      "@id": "#songta",
+      "@type": "Product",
+      "name": "松塔样品台",
+      "description": "验收用虚构产品。团队可按项目命名工作区，管理员通过邮件邀请同事，成员共享样品清单。",
+      "url": "/wiki/songta.html"
+    },
+    {
+      "@id": "#songta-team-cn-monthly",
+      "@type": "Offer",
+      "name": "松塔样品台团队版",
+      "description": "验收用虚构报价。中国大陆官网月付，每个工作区每月人民币 199 元，含 8 个成员席位，管理员计入席位。",
+      "about": {
+        "@id": "#songta"
+      },
+      "url": "/pricing/songta-team.html"
+    }
+  ]
+}
