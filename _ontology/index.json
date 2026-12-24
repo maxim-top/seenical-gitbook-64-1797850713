@@ -51,6 +51,18 @@
           "url": "/qa/songta-team-12-seats.html"
         }
       }
+    },
+    {
+      "id": "songta-two-month-budget",
+      "type": "Question",
+      "name": "松塔样品台团队版两个月预算及次月剩余席位怎么算？",
+      "description": "中国大陆官网月付模拟报价。首月两个工作区共 598 元，次月三个工作区共 897 元，两个月合计 1,495 元。次月每区用 8 席，各余 4 席，合计余 12 席。",
+      "pages": {
+        "zh-hans": {
+          "source": "zh-hans/qa/songta-two-month-budget.md",
+          "url": "/qa/songta-two-month-budget.html"
+        }
+      }
     }
   ]
 }

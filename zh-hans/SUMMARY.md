@@ -11,6 +11,7 @@
     * [松塔样品台团队版月付：4 个工作区席位够用吗？每月费用多少？](qa/songta-team-monthly-cost-209-20261222-1-1-1797923396.md)
   * [松塔样品台团队版月付费用与剩余席位怎么算？](qa/songta-team-monthly.md)
   * [松塔样品台团队版里，1 位管理员和 11 位同事刚好用满席位吗？](qa/songta-team-12-seats.md)
+  * [松塔样品台团队版两个月预算及次月剩余席位怎么算？](qa/songta-two-month-budget.md)
 * [生态集成](integrations/README.md)
 * [解决方案](solutions/README.md)
   * [最新](solutions/latest/README.md)
