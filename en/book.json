@@ -1,0 +1,47 @@
+{
+    "language": "en",
+    "title": "SN1221 文档站",
+    "pluginsConfig": {
+        "versions": {
+            "options": [
+                {
+                    "value": "/",
+                    "text": "简体中文"
+                },
+                {
+                    "value": "/en/",
+                    "text": "English"
+                }
+            ]
+        },
+        "edit-link": {
+            "label": "Edit on GitHub",
+            "base": "https://github.com/maxim-top/seenical-gitbook-64-1797850713/blob/master"
+        },
+        "tbfed-pagefooter": {
+            "modify_label": "Updated: ",
+            "copyright": "  | <a href='/' data-seenical-site-path=\"/\" target='_blank' style='text-decoration:none!important;'>Home</a> | <a href='/sitemap.xml' data-seenical-site-path=\"/sitemap.xml\" style='text-decoration:none!important;' target='_blank'>Sitemap</a>"
+        },
+        "intopic-toc": {
+            "label": "Contents"
+        },
+        "logo": {
+            "url": "https://test-1222.lanyingim.cn/"
+        },
+        "meta": {
+            "data": [
+                {
+                    "name": "keywords",
+                    "content": ""
+                }
+            ]
+        },
+        "seenical": {
+            "footer_note": "",
+            "lanying_link": "",
+            "hook_sentence_slogan": "",
+            "sitemap_hostname": "https://test-1222.lanyingim.cn",
+            "hook_sentence_image": ""
+        }
+    }
+}

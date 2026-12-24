@@ -79,7 +79,16 @@
         },
         "versions": {
             "type": "languages",
-            "options": []
+            "options": [
+                {
+                    "value": "/",
+                    "text": "简体中文"
+                },
+                {
+                    "value": "/en/",
+                    "text": "English"
+                }
+            ]
         },
         "sharing": {
             "douban": true,
@@ -116,7 +125,7 @@
             ]
         },
         "logo": {
-            "url": "/"
+            "url": "https://test-1222.lanyingim.cn/"
         },
         "intopic-toc": {
             "selector": ".markdown-section h1, .markdown-section h2, .markdown-section h3",
