@@ -14,5 +14,6 @@
             "public_path": "/en/"
         }
     },
-    "legacy_root_language": "zh-hans"
+    "legacy_root_language": "zh-hans",
+    "language_selector_signature": "2c818fa4d0e2696b1316933a36a1465af9eef250d4747b9d548f1984b30c9ee2"
 }
